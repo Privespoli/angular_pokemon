@@ -58,3 +58,7 @@ Angular CLI does not come with an end-to-end testing framework by default. You c
 
 For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
 # angular_pokemon
+
+
+Hagan una lista de pokemon usando la pokeapi, usen axios para consumir la api de pokeapi, muestren un listado de los primeros 300 pokemon, ese listado deben ser tarjetas con su imagen y su nombre, al darle click a una tarjeta, NO DEBE abrirse un modal sino que debe renderizar la info como si si nos redireccionara a otra pagina tipo “/info/pikachu” pero realmente no van a usar las redirecciones <a href> normales de html, sino que usaran las de angular
+fórmula de ruta:  info/:id
